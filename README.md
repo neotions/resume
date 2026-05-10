@@ -4,7 +4,7 @@
 
 ---
 
-## Experience
+#### Experience
 
 #### Senior Full Stack Developer | Pannos Marketing | `2025–Current`
 > - Built and shipped internal AI and automation tools across a financial-services-focused marketing agency, helping open up new technical product opportunities beyond traditional website work.
@@ -42,7 +42,9 @@
 > - Assisted with web, design, and marketing production in a fast-moving startup environment.
 > - Created and updated web assets, marketing materials, and digital content while supporting broader design and communications work.
 
-## Education
+---
+
+#### Education
 
 #### Georgia Institute of Technology | M.S. Computer Science | `Ongoing since 2024`
 > - Graduate Operating Systems — C, C++, POSIX, sockets, gRPC, Protocol Buffers, Makefiles, distributed systems concepts.
@@ -60,13 +62,16 @@
 #### University of Massachusetts Lowell | B.F.A. Graphic Design | `Graduated 2021`
 > - Graphic design, UX design, color theory, creative coding, 3D modeling, and Adobe Creative Cloud.
 
+---
 
-## Certifications
+#### Certifications
 
 > - Kentico Developer Certification.
 > - Kentico Content Modeling Certification.
 
-## Technical Skills
+---
+
+#### Technical Skills
 
 > - **Languages:** C#, Python, TypeScript, JavaScript, PHP, C, C++, Java, SQL.
 > - **Frameworks / Platforms:** ASP.NET Core, MVC, WordPress, React, Node.js, Kentico, Flask.
